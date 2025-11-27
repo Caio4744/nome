@@ -1,0 +1,28 @@
+body{
+    background-image:url("./playstation-2-wallpaper-original-image-by-u-adamlbiscuit-v0-79fjwa82qyrc1.png") ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+label{
+    background-color:black;
+    font-size: 29px;
+     color: brown;
+}
+h1{
+    font-size: 50px;
+     color: brown;
+}
+button{
+    font-size: 29px;
+    color: brown;
+    background-color:black;
+}
+from{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
